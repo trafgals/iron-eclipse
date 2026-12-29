@@ -1,0 +1,33 @@
+Generate **EXACTLY ONE single video clip** (1 single video generation tool call only — DO NOT generate multiple clips, DO NOT stitch multiple acts, DO NOT retry or regenerate after the first clip succeeds).
+
+Save the single generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/pass3_clip1.mp4`.
+
+### Video Generation Prompt & Direction — ULTRA-FLUID UNBROKEN SAKUGA "ONER"
+Create an ultra-violent, **impossibly fluid** 10-second dark-fantasy Japanese anime sakuga clip in the authentic style of *Berserk* (Kentaro Miura's gritty ink-washed manga aesthetic + peak modern Japanese feature-film sakuga):
+
+- **CRITICAL FLUIDITY & CAMERA RULE (THE #1 PRIORITY):**
+  - **ONE SINGLE UNBROKEN CONTINUOUS TRACKING SHOT ("ONER") — ZERO HARD CUTS, ZERO QUICK-CUT MONTAGE, ZERO STATIC HOLDS.**
+  - Full animation on 1s and 2s with buttery-smooth, high-framerate sakuga weight, continuous billowing cloak and pouring rain physics, sweeping motion-blur smear arcs, and unbroken kinetic momentum from frame 1 to the final frame.
+  - The camera starts low and tight orbiting Vaelen in the mud, whips fluidly around his body as he counters in close quarters, pulls back seamlessly in a wide sweeping arc as he winds up his colossal axe, and surges forward with violent camera shake through the final cleave—all in ONE continuous unbroken camera movement.
+
+- **Art Style & Atmosphere:**
+  - Authentic Japanese cel-shaded dark-fantasy anime with razor-sharp black ink outlines, dense Kentaro Miura crosshatching, stark chiaroscuro lighting, mud splashes, sparks, and pouring diagonal rain.
+  - Sky: **ONE single** massive blood-red solar eclipse (strictly one eclipse orb, never two) glowing through storm clouds with occasional jagged lightning.
+
+- **Protagonist (Vaelen):**
+  - Lean, feral, battle-scarred young warrior with spiky messy short black hair, bloodied facial scars, **right eye scarred shut**, clad in battered dark segmented black-iron plate armor, a tattered billowing crimson cloak, and an iron chain wrapped around his gauntlet.
+
+- **Weapon — The Hellslayer Decapitator:**
+  - An absurdly colossal, man-sized, chipped and rune-scarred black-iron double-bearded executioner battleaxe—genuinely massive and visibly heavy to swing. **CRITICAL CONTINUITY:** The colossal axe stays physically gripped in his hands throughout the entire unbroken shot (never vanishing or teleporting).
+
+- **Desperate, Lethal Heavy-Weapon Choreography (Continuous Unbroken Chain):**
+  - Opening in the middle of a desperate melee in pouring rain: an iron-masked cultist slashes Vaelen's shoulder (sparks and crimson blood spraying) while a horned bone-armored fiend lunges from his blind side.
+  - Caught mid-recovery by the immense weight of the Hellslayer Decapitator, Vaelen flows seamlessly through desperate close-quarters survival moves without a single cut: he snaps the heavy iron butt-end/pommel of the axe shaft backward to shatter the cultist's iron mask in a burst of sparks and blood, pivots smoothly to slam a savage armored elbow into the fiend's jaw, and fires an armored-boot front kick to blast it backward—all while keeping his grip on the colossal axe shaft.
+  - Using the recoil of the kick to plant his boots deep into the mud, he flows straight into one monstrous, full-body spinning cleave of the Hellslayer Decapitator—the massive iron head dragging mud and white-hot sparks before whipping into a colossal white-and-crimson ink-smear arc that explodes into **stark high-contrast black-and-white/crimson sakuga impact frames**, bisecting lunging zealots and bone fiends in flying armor shards, sparks, and thick spraying ribbons of crimson blood.
+  - Continuous follow-through momentum carries straight through the final second as mud, rain, and severed steel rain down—never stopping for a static pose.
+
+- **Audio:** Heavy pouring rain, deep rolling thunder, ragged breath, bone-crunching pommel/elbow/kick impacts, heavy iron dragging through mud, and a deafening low-end roar + wet steel-and-flesh cleave on the final swing.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call**. Do not generate a second clip.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/pass3_clip1.mp4` and report its exact path, duration, resolution, and fps.

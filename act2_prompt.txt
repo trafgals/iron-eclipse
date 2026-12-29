@@ -1,0 +1,31 @@
+Generate **EXACTLY ONE single unbroken 10-second video clip** (10s, 16:9 — **1 single video generation tool call only**, DO NOT use 30s, DO NOT split into multiple clips or retry after failure).
+
+Use `/Users/dimitri/proj/violence/vaelen_ref.png` as a visual character/weapon reference if the video generation tool supports reference images, so Vaelen and The Hellslayer Decapitator match seamlessly.
+
+Save the generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/act2_demons.mp4`.
+
+### Video Generation Prompt — ACT II: THE ABYSSAL STAMPEDE (UNBROKEN SAKUGA "ONER")
+Create an ultra-violent, **impossibly fluid** dark-fantasy Japanese anime sakuga clip in the authentic style of *Berserk* (Kentaro Miura's gritty ink-washed dark fantasy + theatrical Japanese sakuga):
+
+- **CRITICAL FLUIDITY & CAMERA RULE:**
+  - **ONE SINGLE UNBROKEN CONTINUOUS TRACKING SHOT ("ONER") — ZERO HARD CUTS, ZERO QUICK-CUT MONTAGE, ZERO STATIC HOLDS.**
+  - Full animation on 1s and 2s with buttery-smooth kinetic weight, continuous billowing crimson cloak, pouring rain, lava embers, sweeping ink-smear arcs, and unbroken camera tracking from start to finish.
+
+- **Art Style & Locked Background Continuity (CRITICAL):**
+  - Exact same authentic Japanese cel-shaded dark-fantasy anime aesthetic as `@Image1` (`vaelen_ref.png`): sharp black ink outlines, dense crosshatching, stark chiaroscuro lighting.
+  - **LOCKED CANONICAL BACKGROUND (MUST MATCH `@Image1`):** A vast, churned, rain-slicked muddy battlefield with shallow blood-tinted puddles, scattered broken shields, and rusted swords planted in the mud. Rising across the dark misty horizon is the **same jagged, ruined Gothic stone castle/fortress silhouette** with crumbling battlements and broken towers from `@Image1`. Centered high in the storm-choked dark clouds directly above the ruined fortress is **strictly ONE single** massive glowing blood-red solar eclipse (pitch-black core with fiery crimson corona), with continuous heavy diagonal pouring rain and intermittent jagged lightning. Do NOT change the location or sky—only a glowing volcanic fissure cracks open directly in the muddy foreground in front of the same ruined fortress.
+  - **Protagonist (Vaelen):** Lean, feral, battle-scarred young warrior with spiky messy short black hair, **right eye scarred shut**, battered dark segmented black-iron plate armor, tattered billowing crimson cloak, chain wrapped around his gauntlet.
+  - **Weapon — The Hellslayer Decapitator:** Absurdly colossal, man-sized chipped and rune-scarred black-iron double-bearded executioner battleaxe. **Stays physically gripped in his hands the entire shot (never vanishing).**
+
+- **Desperate, Lethal Heavy-Weapon Action (Unbroken Continuous Chain):**
+  - The muddy battlefield splits open into a glowing volcanic magma chasm as a swarm of grotesque, multi-limbed bone-armored fiends, winged hellhounds, and a towering horned demon juggernaut erupt from the fissure.
+  - A winged hellhound lunges straight at Vaelen's throat—its fangs tear into his pauldron/forearm in a spray of blood. Caught off-balance by his colossal axe's weight, Vaelen fights desperately: he smashes a brutal armored headbutt into the hellhound's snout and rams the heavy iron butt-end of the axe shaft through its jaw, flinging it away.
+  - The camera whips smoothly without cutting as the towering horned demon juggernaut brings a massive bone cleaver crashing down—Vaelen barely catches the blow on the iron shaft of the Hellslayer Decapitator, sparks exploding as his boots skid deep trenches in the mud.
+  - Fighting tooth-and-nail, he drives an armored-boot kick off the demon's knee to vault straight up onto its massive shoulder, heaves the colossal Hellslayer Decapitator high overhead, and plunges straight down—**splitting the horned juggernaut clean from crown to sternum** in a violent white-and-crimson ink-smear arc and a **stark high-contrast black-and-white/crimson sakuga impact frame**, erupting in dark crimson demon ichor, shattered bone armor, and rising magma embers.
+  - Unbroken follow-through straight to the final second—no static hero pose.
+
+- **Audio:** Roaring volcanic fissures, pouring rain, snarling demon screeches, visceral bone-crunching close-quarters impacts, ear-splitting metallic parry screech, and a thunderous low-end cleave + demonic death roar.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call** (**10s**, 16:9). If it fails or returns `rate_limited`, exit immediately without waiting or retrying.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/act2_demons.mp4` and report its exact path, duration, resolution, and fps.

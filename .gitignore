@@ -1,0 +1,4 @@
+# Unrelated or duplicate raw files
+suno_lyrics/
+generated_videos/
+.DS_Store

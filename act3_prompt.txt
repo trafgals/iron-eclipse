@@ -1,0 +1,31 @@
+Generate **EXACTLY ONE single unbroken 10-second video clip** (10s, 16:9 — **1 single video generation tool call only**, DO NOT use 30s, DO NOT split into multiple clips or retry after failure).
+
+Use `/Users/dimitri/proj/violence/vaelen_ref.png` as a visual character/weapon reference if the video generation tool supports reference images, so Vaelen and The Hellslayer Decapitator match seamlessly.
+
+Save the generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/act3_satan.mp4`.
+
+### Video Generation Prompt — ACT III: THE THRONE OF FLIES (MALAKOR, LORD OF HELL — UNBROKEN SAKUGA "ONER")
+Create an ultra-violent, **impossibly fluid** dark-fantasy Japanese anime sakuga clip in the authentic style of *Berserk* (Kentaro Miura's gritty ink-washed dark fantasy + theatrical Japanese sakuga):
+
+- **CRITICAL FLUIDITY & CAMERA RULE:**
+  - **ONE SINGLE UNBROKEN CONTINUOUS TRACKING SHOT ("ONER") — ZERO HARD CUTS, ZERO QUICK-CUT MONTAGE, ZERO STATIC HOLDS.**
+  - Full animation on 1s and 2s with buttery-smooth kinetic weight, continuous billowing crimson cloak, pouring rain, swirling hellfire embers, sweeping ink-smear arcs, and unbroken camera tracking from start to finish.
+
+- **Art Style & Locked Background Continuity (CRITICAL):**
+  - Exact same authentic Japanese cel-shaded dark-fantasy anime aesthetic as the reference image: sharp black ink outlines, dense crosshatching, stark chiaroscuro lighting.
+  - **LOCKED CANONICAL BACKGROUND (MUST MATCH REFERENCE):** A vast, churned, rain-slicked muddy battlefield with shallow blood-tinted puddles, scattered broken shields, and rusted swords planted in the mud. Rising across the dark misty horizon is the **same jagged, ruined Gothic stone castle/fortress silhouette** with crumbling battlements and broken towers from the reference image. Centered high in the storm-choked dark clouds directly above the ruined fortress is **strictly ONE single** massive glowing blood-red solar eclipse (pitch-black core with fiery crimson corona), with continuous heavy diagonal pouring rain and intermittent jagged lightning. Do NOT change the location or sky.
+  - **Protagonist (Vaelen):** Lean, feral, battle-scarred young warrior with spiky messy short black hair, **right eye scarred shut**, battered dark segmented black-iron plate armor, tattered billowing crimson cloak, chain wrapped around his gauntlet.
+  - **Weapon — The Hellslayer Decapitator:** Absurdly colossal, man-sized chipped and rune-scarred black-iron double-bearded executioner battleaxe. **Stays physically gripped in his hands the entire shot (never vanishing).**
+
+- **Desperate Titan-vs-Titan Action (Unbroken Continuous Chain):**
+  - From the storm-wracked crimson clouds crashes down **Malakor, Lord of the Pit**—a towering, six-winged, obsidian-horned Satanic colossus wreathed in roaring hellfire and crowned in iron skulls, wielding a colossal flaming trident-scythe.
+  - Malakor's burning scythe slams into the earth in a shockwave of mud and fire—the glancing blast shatters Vaelen's left iron pauldron in a burst of sparks and crimson blood, blasting him skidding backward until he violently jams the heavy head of the Hellslayer Decapitator into the mud to stop himself.
+  - Gritting bloodied teeth as dark feral black-crimson lightning crackles around his battered armor, Vaelen ducks desperately under a sweeping hellfire claw, slams an armored-boot kick off Malakor's fiery wrist, and **sprints straight UP the burning shaft of the demon-king's colossal scythe**—the camera tracking tightly upward with him through sparks and flames!
+  - Launching off the top of the scythe, Vaelen whips his entire body into a monstrous aerial corkscrew cleave of the Hellslayer Decapitator—**shearing through Malakor's obsidian horns and decapitating the Lord of Hell** in a blinding **stark black-and-white/crimson sakuga impact frame** as hellfire and dark crimson blood explode across the storm sky!
+  - Continuous unbroken momentum straight to the final second—no static hero pose.
+
+- **Audio:** Deafening demonic roar, roaring hellfire, shattering iron armor, ragged gasps, metallic sprint-sparks up the flaming weapon, and a catastrophic low-end cleave + shockwave boom.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call** (**10s**, 16:9). If it fails or returns `rate_limited`, exit immediately without waiting or retrying.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/act3_satan.mp4` and report its exact path, duration, resolution, and fps.

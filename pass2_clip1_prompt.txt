@@ -1,0 +1,21 @@
+Generate **EXACTLY ONE single video clip** (1 single video generation tool call only — DO NOT generate multiple clips, DO NOT stitch multiple acts, DO NOT retry or regenerate after the first clip succeeds).
+
+Save or report the single generated clip in `/Users/dimitri/proj/violence/generated_videos/` and also copy it to `/Users/dimitri/proj/violence/pass2_clip1.mp4`.
+
+### Video Generation Prompt & Direction
+Create an ultra-violent, ultra-fluid, jaw-dropping 10-second dark-fantasy Japanese anime sakuga clip in the authentic style of *Berserk* (Kentaro Miura's gritty ink-washed manga aesthetic + high-budget modern Japanese sakuga):
+
+- **Art Style & Atmosphere:** Authentic Japanese cel-shaded dark-fantasy anime with razor-sharp black ink outlines, dense crosshatching, dramatic chiaroscuro shadows, and zero Western-barbarian look. Setting: a churned, rain-slicked muddy battlefield under heavy diagonal pouring rain, jagged lightning flashes, swirling ash, and a massive blood-red solar eclipse burning in storm-choked skies.
+- **Protagonist (Vaelen):** A lean, feral, battle-scarred young warrior with spiky messy short black hair, bloodied facial scars, right eye scarred shut, clad in battered dark segmented black-iron plate armor, a tattered billowing crimson cloak, and a heavy iron chain wrapped around his gauntlet.
+- **Weapon — The Hellslayer Decapitator:** An absurdly colossal, man-sized, chipped and rune-scarred black-iron double-bearded executioner battleaxe—genuinely massive, brutal, and visibly heavy to swing. **CRITICAL CONTINUITY:** The colossal axe stays physically in his hands/grip throughout the entire clip (never vanishing during kicks or close-quarters strikes).
+- **Desperate, Lethal Heavy-Weapon Combat (1–2 continuous dynamic tracking shots, ultra-fluid 24fps sakuga):**
+  - Vaelen is nearly overwhelmed in the mud by lunging iron-masked zealots and snarling bone-armored demon-skeletons closing in from all sides.
+  - Because the Hellslayer Decapitator is massive and slow to recover, every second is desperate and dangerous: a zealot's blade grazes Vaelen's cheek and pauldron in a burst of blood.
+  - Fighting tooth-and-nail for survival while gripping the heavy axe shaft, Vaelen violently jams the thick iron butt-end/hilt of the axe handle straight into a lunging masked inquisitor's face (shattering the iron mask in sparks and blood), drives a savage armored elbow into a clawing fiend's jaw, and fires a brutal armored-boot front kick into a charging spearman's chest to carve out half a second of breathing room.
+  - Gritting bloodied teeth with feral rage, he plants his boots deep into the mud and heaves his entire body into ONE monstrous, momentum-heavy horizontal cleave of the Hellslayer Decapitator—exploding into a colossal sweeping white-and-crimson ink-smear arc, **stark high-contrast black-and-white/crimson sakuga impact frames**, flying sparks, shattered iron armor, severed limbs/bones, and thick spraying ribbons of crimson blood tearing through multiple attackers at once.
+  - **Camera & Pacing:** Dynamic, cinematic, fluid tracking camera (NOT a static locked-off camera)—starts tight and chaotic in the melee with visceral whip-pans on the hilt/elbow/kick strikes, then whips wide with intense camera shake as the colossal axe cleave tears across the frame. Relentless momentum straight through to the final second—no static hero pose at the end.
+- **Audio:** Heavy pouring rain, rolling thunder, ragged gasps, bone-crunching close-quarters hilt/elbow/kick impacts, heavy metallic scraping, and a deafening low-end roar + wet steel-and-flesh cleave on the final swing.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call**. Do not generate a second clip.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/pass2_clip1.mp4` and report its exact path, duration, resolution, and fps.

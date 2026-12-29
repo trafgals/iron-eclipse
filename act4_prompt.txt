@@ -1,0 +1,31 @@
+Generate **EXACTLY ONE single unbroken 10-second video clip** (10s, 16:9 — **1 single video generation tool call only**, DO NOT use 30s, DO NOT split into multiple clips or retry after failure).
+
+Use `/Users/dimitri/proj/violence/vaelen_ref.png` as a visual character/weapon reference if the video generation tool supports reference images, so Vaelen and The Hellslayer Decapitator match seamlessly.
+
+Save the generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/act4_god.mp4`.
+
+### Video Generation Prompt — ACT IV: THE BLEEDING HEAVEN (SERAPH-REX, THE FALSE GOD — UNBROKEN SAKUGA "ONER")
+Create an ultra-violent, **impossibly fluid** dark-fantasy Japanese anime sakuga finale clip in the authentic style of *Berserk* (Kentaro Miura's gritty ink-washed dark fantasy + theatrical Japanese sakuga):
+
+- **CRITICAL FLUIDITY & CAMERA RULE:**
+  - **ONE SINGLE UNBROKEN CONTINUOUS TRACKING SHOT ("ONER") — ZERO HARD CUTS, ZERO QUICK-CUT MONTAGE.**
+  - Full animation on 1s and 2s with buttery-smooth kinetic weight, continuous billowing crimson cloak, pouring black rain, divine lightning, sweeping ink-smear arcs, and unbroken camera tracking from start to finish.
+
+- **Art Style & Locked Background Continuity (CRITICAL):**
+  - Exact same authentic Japanese cel-shaded dark-fantasy anime aesthetic as the reference image: sharp black ink outlines, dense crosshatching, stark chiaroscuro lighting.
+  - **LOCKED CANONICAL BACKGROUND (MUST MATCH REFERENCE):** The exact same vast, churned, rain-slicked muddy battlefield littered with fallen demons, broken shields, and rusted swords, with the **same jagged, ruined Gothic stone castle/fortress silhouette** (crumbling battlements and broken towers) rising across the misty horizon. Centered high in the storm-choked dark clouds directly above the ruined fortress is **strictly ONE single** massive glowing blood-red solar eclipse (which tears open and splits cleanly in half at the climax), under continuous heavy diagonal pouring rain. Do NOT change the location.
+  - **Protagonist (Vaelen):** Lean, feral, battle-scarred young warrior with spiky messy short black hair, **right eye scarred shut**, battered smoking dark segmented black-iron plate armor, tattered billowing crimson cloak, chain wrapped around his gauntlet.
+  - **Weapon — The Hellslayer Decapitator:** Absurdly colossal, man-sized chipped and rune-scarred black-iron double-bearded executioner battleaxe, glowing white-hot from friction and fury. **Stays physically gripped in his hands the entire shot (never vanishing).**
+
+- **Cataclysmic God-Slaying Finale (Unbroken Continuous Chain):**
+  - The single blood-red solar eclipse tears open like a colossal burning golden eye. Descending on concentric spinning rings of burning eyes and shattered marble halos comes **Seraph-Rex, the Radiant Usurper**—a terrifying, towering, multi-faced eldritch deity dripping molten gold and divine lightning.
+  - Seraph-Rex unleashes a blinding, earth-vaporizing beam of golden divine wrath straight down at Vaelen.
+  - Bleeding and battered, Vaelen plants his boots into the fallen demon-king's rubble and rockets straight UP into the blinding beam—shielding his face with his chained iron gauntlet as his armor plates blister and spark, then heaving the white-hot **Hellslayer Decapitator** with every ounce of desperate fury to **cleave the divine laser straight down the center**, shattering the angelic halos around the deity like glass!
+  - Riding the explosive momentum straight into the deity's celestial chest, Vaelen drives the colossal glowing axe clean through Seraph-Rex in a cataclysmic **stark black-and-white/gold-and-crimson sakuga impact frame** that **splits the solar eclipse in the sky cleanly in half**!
+  - Seamless sweeping pull-back into the final cinematic image: molten golden god-blood and black rain pour over a mountain of shattered halos, severed horns, and broken steel as Vaelen lands hard and plants the ruined, smoking Hellslayer Decapitator into the earth, his tattered crimson cloak whipping wildly in the storm beneath the split bleeding sky.
+
+- **Audio:** Haunting distorted angelic choir warped into a deafening divine laser hum, shattering glass-like halos, blistering metallic heat, a cataclysmic bass-drop axe cleave splitting the sky, fading into heavy rain and whipping wind.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call** (**10s**, 16:9). If it fails or returns `rate_limited`, exit immediately without waiting or retrying.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/act4_god.mp4` and report its exact path, duration, resolution, and fps.
