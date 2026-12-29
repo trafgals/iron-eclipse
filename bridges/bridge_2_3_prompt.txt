@@ -1,0 +1,24 @@
+Generate **EXACTLY ONE single unbroken 5-second animated bridge clip** (5s, 16:9 — **1 single video generation tool call only**; if 5s is not a valid duration, use the closest short duration such as 4s, 6s, or 8s, never 30s; DO NOT split into multiple clips or retry after failure).
+
+**CRITICAL KEYFRAME CONDITIONING:**
+- Use `/Users/dimitri/proj/violence/bridges/act2_end.png` as the **exact FIRST FRAME / start image** (`@Image1`).
+- Use `/Users/dimitri/proj/violence/bridges/act3_start.png` as the **exact LAST FRAME / end image** (`@Image2`) if the video generation tool supports start+end frame conditioning (otherwise pass both as reference images and animate smoothly from `@Image1` to `@Image2`).
+
+Save the generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/bridges/bridge_2_3.mp4`.
+
+### Video Generation Prompt — BRIDGE II → III (UNBROKEN CONTINUITY SHOT)
+Create an **impossibly fluid**, unbroken 5-second dark-fantasy Japanese anime sakuga bridge shot in the exact cel-shaded *Berserk* aesthetic of `@Image1` and `@Image2`, seamlessly connecting the final frame of Act II (`@Image1`) directly into the opening frame of Act III (`@Image2`):
+
+- **CRITICAL CAMERA & FLUIDITY RULE:**
+  - **ONE SINGLE UNBROKEN CONTINUOUS TRACKING SHOT — ZERO HARD CUTS, ZERO FADES, ZERO STATIC HOLDS.**
+  - Full animation on 1s and 2s with heavy kinetic weight, continuous diagonal pouring rain, billowing crimson cloak, drifting embers giving way to storm clouds.
+- **Exact Start-to-End Motion Choreography:**
+  - **Start (`@Image1`):** Begins directly on the wide battlefield shot where the bisected purple-grey horned demon juggernaut lies split open on the left amidst glowing embers, and Vaelen stands crouched on the right holding the Hellslayer Decapitator low, with the ruined Gothic fortress and **strictly ONE single** blood-red solar eclipse above.
+  - **Mid-Motion:** Vaelen yanks the heavy bloodied axe free and turns sharply as a thunderous sonic shockwave and dark storm front blow out the rising embers. The camera tracks fluidly leftward alongside Vaelen as he lunges/sprints across the rain-slicked mud from right-of-frame to left-of-frame, swinging the colossal Hellslayer Decapitator up into a high defensive guard on his right as the blood-red eclipse shifts into the upper-left sky.
+  - **End (`@Image2`):** Above the misty ruined fortress on the upper-right, the pitch-black storm clouds violently part and **Malakor, Lord of Hell**—a towering, six-winged, obsidian-horned Satanic colossus with glowing fiery eyes and chest—bursts downward through the thunderheads, wings spread wide, while Vaelen braces in the lower-left foreground gripping the raised Hellslayer Decapitator, matching `@Image2` seamlessly.
+- **Continuity Lock:** Same lean scarred warrior (spiky black hair, dark segmented plate armor, tattered crimson cloak), same colossal black-iron double-bearded axe gripped in both hands the entire shot, strictly ONE blood-red solar eclipse, same muddy battlefield and ruined Gothic fortress silhouette.
+- **Audio:** Dying volcanic crackle drowned out by a sudden deafening thunderclap, heavy armored boots splashing through mud, whipping wind and cloak, culminating in massive leathery wingbeats and an earth-shaking demonic roar from the sky.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call**. If it fails or returns `rate_limited`, exit immediately without waiting or retrying.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/bridges/bridge_2_3.mp4` and report its exact path, duration, resolution, and fps.

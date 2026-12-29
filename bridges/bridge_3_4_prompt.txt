@@ -1,0 +1,24 @@
+Generate **EXACTLY ONE single unbroken 5-second animated bridge clip** (5s, 16:9 — **1 single video generation tool call only**; if 5s is not a valid duration, use the closest short duration such as 4s, 6s, or 8s, never 30s; DO NOT split into multiple clips or retry after failure).
+
+**CRITICAL KEYFRAME CONDITIONING:**
+- Use `/Users/dimitri/proj/violence/bridges/act3_end.png` as the **exact FIRST FRAME / start image** (`@Image1`).
+- Use `/Users/dimitri/proj/violence/bridges/act4_start.png` as the **exact LAST FRAME / end image** (`@Image2`) if the video generation tool supports start+end frame conditioning (otherwise pass both as reference images and animate smoothly from `@Image1` to `@Image2`).
+
+Save the generated clip in `/Users/dimitri/proj/violence/generated_videos/` and copy it to `/Users/dimitri/proj/violence/bridges/bridge_3_4.mp4`.
+
+### Video Generation Prompt — BRIDGE III → IV (UNBROKEN CONTINUITY SHOT)
+Create an **impossibly fluid**, unbroken 5-second dark-fantasy Japanese anime sakuga bridge shot in the exact cel-shaded *Berserk* aesthetic of `@Image1` and `@Image2`, seamlessly connecting the final frame of Act III (`@Image1`) directly into the opening frame of Act IV (`@Image2`):
+
+- **CRITICAL CAMERA & FLUIDITY RULE:**
+  - **ONE SINGLE UNBROKEN CONTINUOUS CAMERA MOVE — ZERO HARD CUTS, ZERO FADES, ZERO STATIC HOLDS.**
+  - Full animation on 1s and 2s with raw exhausted physical weight, heavy pouring rain, billowing tattered crimson cloak, and shifting storm-to-divine lighting.
+- **Exact Start-to-End Motion Choreography:**
+  - **Start (`@Image1`):** Begins directly on the tight shot of Vaelen kneeling exhausted and bloodied in the pouring rain, his right shoulder pauldron torn open, eyes squeezed shut in pain as he leans heavily on the wooden shaft of the Hellslayer Decapitator planted in the mud, Malakor's smoldering dark remains smoking in the misty background.
+  - **Mid-Motion:** Rain streams down Vaelen's scarred face as he takes a ragged breath; suddenly, an eerie blinding golden-white radiance and high harmonic shockwave pulse down from the storm sky above, illuminating the wet mud and corpses around him. Vaelen's good eye snaps open in feral defiance—gritting bloodied teeth, he plants his boot in the mud and hauls himself violently back up using the axe shaft as the camera pulls back slightly and orbits smoothly around to his front-left.
+  - **End (`@Image2`):** Vaelen heaves the massive rune-scarred double-bearded head of the Hellslayer Decapitator up diagonally on the left, settling into a low, coiled combat stance with his chained iron gauntlet gripping the shaft, staring fiercely upward-left toward the tearing sky amidst fallen armor and swords in the mud, matching `@Image2` seamlessly.
+- **Continuity Lock:** Same lean scarred warrior (spiky black hair, right eye scarred shut, bloodied cheek, battered dark segmented plate armor, tattered crimson cloak, chain wrapped around gauntlet), same colossal black-iron double-bearded axe gripped the entire time (never vanishing), same rain-drenched muddy battlefield.
+- **Audio:** Heavy pouring rain, ragged pained gasps, sudden eerie distant celestial hum and crackling thunder overhead, wet armor creaking as Vaelen stands, heavy metallic heft of the axe swinging up into guard.
+
+### Strict Execution Rules
+1. Make **ONLY 1 video generation call**. If it fails or returns `rate_limited`, exit immediately without waiting or retrying.
+2. Copy the resulting `.mp4` to `/Users/dimitri/proj/violence/bridges/bridge_3_4.mp4` and report its exact path, duration, resolution, and fps.

@@ -1,6 +1,6 @@
 # IRON ECLIPSE: THE GOD-BUTCHER'S HYMN
 
-An ultra-violent, ultra-fluid, *Berserk*-inspired dark-fantasy anime short film (**39s, 1280×720, 24 fps**) generated with **Muse CLI**, edited and stitched with **FFmpeg**, and documented end-to-end with every prompt, reference frame, script, and conversation log.
+An ultra-violent, ultra-fluid, *Berserk*-inspired dark-fantasy anime short film (**43s, 1280×720, 24 fps**) generated with **Muse CLI**, edited and stitched with **FFmpeg**, and documented end-to-end with every prompt, reference frame, bridge keyframe, script, and conversation log.
 
 ## Final Film
 
@@ -11,6 +11,7 @@ An ultra-violent, ultra-fluid, *Berserk*-inspired dark-fantasy anime short film 
 Protagonist **Vaelen, the Ash-Swordsman**—a lean, battle-scarred, one-eyed warrior in battered black iron plate and a tattered crimson cloak—wields **The Hellslayer Decapitator**, an absurdly colossal, rune-scarred double-bearded executioner battleaxe chained to his gauntlet.
 
 1. **Act I — The Slaughterfield** ([`pass3_clip1.mp4`](pass3_clip1.mp4) / [`pass3_clip1_prompt.txt`](pass3_clip1_prompt.txt)): Unbroken orbiting sakuga "oner" in pouring rain—mask-shattering close-quarters counter, armored elbow, boot kick, 360° mud-and-white-hot-sparks axe drag, and sweeping ink-smear cleave.
+   - *Dedicated animated bridge ([`bridges/bridge_1_2.mp4`](bridges/bridge_1_2.mp4)): 5-second start-to-end keyframe-conditioned orbit (`act1_end.png` → `act2_start.png`) where Vaelen rises from his crouch, hoists the Hellslayer Decapitator across his torso through a lightning flash, and lands in the exact opening stance of Act II.*
 2. **Act II — The Abyssal Stampede** ([`act2_demons.mp4`](act2_demons.mp4) / [`act2_prompt.txt`](act2_prompt.txt)): A magma fissure rips open in front of the ruined Gothic fortress—Vaelen rams the iron axe shaft through a winged hellhound's jaws, vaults off a horned juggernaut's shin onto its shoulders, and splits it cleanly in half in a stark black-and-white/crimson impact frame.
    - *Storm lightning-flash transition (`xfade=transition=fadewhite`, 0.32s) bridges the demon's collapse into Malakor's descent.*
 3. **Act III — The Throne of Flies** ([`act3_satan.mp4`](act3_satan.mp4) / [`act3_prompt.txt`](act3_prompt.txt)): **Malakor, Lord of Hell** descends in hellfire and shatters Vaelen's pauldron—Vaelen sprints straight *up* the burning shaft of Malakor's scythe, launches across the blood-red eclipse, and decapitates the demon-king.
@@ -42,8 +43,12 @@ Protagonist **Vaelen, the Ash-Swordsman**—a lean, battle-scarred, one-eyed war
 - **Strict 1-call guardrails:** Adding an explicit rule (*"Make ONLY 1 video generation call; if rate-limited, exit immediately without retrying"*) prevented runaway internal retry loops.
 - **Unattended batch runner:** [`run_acts_batch.sh`](run_acts_batch.sh) cleanly retried every 15 minutes in the background without waking the agent until all remaining acts completed.
 
-### 6. FFmpeg Editing, Transition & Mastering
-- Trimmed dead frames at act boundaries (`trim` / `atrim`), added a **0.32s storm lightning-flash `xfade=transition=fadewhite`** between Act II and Act III, applied smooth `acrossfade` audio joins (80ms / 320ms), and encoded with `libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 24 -c:a aac -b:a 192k -movflags +faststart`.
+### 6. Start-to-End Keyframe-Conditioned Bridge Clips
+- **Problem:** Even with a locked background and character reference, independent 10-second acts can end and start in different camera angles or poses (e.g., Act I ends facing front-left in a low crouch while Act II opens in left-side profile facing right).
+- **Fix:** Extracted the exact final frame of Act N and exact opening frame of Act N+1 with `ffmpeg` (`bridges/act*_end.png`, `bridges/act*_start.png`) and passed **both** images to Muse CLI (`--image act1_end.png --image act2_start.png`) with a 5-second unbroken camera-orbit prompt. Muse conditioned the first and last frames pixel-accurately, creating a completely seamless animated transition ([`bridges/bridge_1_2.mp4`](bridges/bridge_1_2.mp4)). Prompts and boundary frames for Bridges II→III and III→IV are staged in [`bridges/`](bridges/).
+
+### 7. FFmpeg Editing, Transition & Mastering
+- Trimmed dead frames at act and bridge boundaries (`trim` / `atrim`), blended the pixel-matched Act I → Bridge I→II → Act II joins (`0.16s` `xfade`), kept the **0.32s storm lightning-flash `xfade=transition=fadewhite`** between Act II and Act III, applied matching `acrossfade` audio joins, and encoded with `libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 24 -c:a aac -b:a 192k -movflags +faststart`.
 
 ---
 
@@ -51,7 +56,8 @@ Protagonist **Vaelen, the Ash-Swordsman**—a lean, battle-scarred, one-eyed war
 
 | File | Description |
 | --- | --- |
-| [`iron_eclipse_full.mp4`](iron_eclipse_full.mp4) | Final stitched 4-act movie with lightning-flash Act II→III transition |
+| [`iron_eclipse_full.mp4`](iron_eclipse_full.mp4) | Final stitched 4-act movie with animated Bridge I→II and lightning-flash Act II→III transition |
+| [`bridges/`](bridges/) | Extracted boundary keyframes (`act*_end.png`/`act*_start.png`), animated [`bridge_1_2.mp4`](bridges/bridge_1_2.mp4), and staged bridge prompts |
 | [`iron_eclipse_teaser_cut.mp4`](iron_eclipse_teaser_cut.mp4) | Early Act I highlight cut splicing Pass 3 + Pass 2 monochrome impact frame |
 | [`vaelen_ref.png`](vaelen_ref.png) | Character, weapon & Gothic fortress reference frame extracted from Act I |
 | [`pass1_prompt.txt`](pass1_prompt.txt) – [`pass3_clip1_prompt.txt`](pass3_clip1_prompt.txt) | Iterative Pass 1 → Pass 2 → Pass 3 prompt evolution |
